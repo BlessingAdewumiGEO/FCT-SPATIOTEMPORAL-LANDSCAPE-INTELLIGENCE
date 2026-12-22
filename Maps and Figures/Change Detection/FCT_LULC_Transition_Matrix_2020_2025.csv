@@ -1,0 +1,15 @@
+﻿Transition matrix: 2020 to 2025
+From \ To,Built-up,Vegetation,Water bodies,Bare land,Wetlands
+Built-up,1001790,1529,88,193511,16473
+Vegetation,107318,788163,4514,549402,210721
+Water bodies,9838,3809,13346,738,12809
+Bare land,1644243,172166,69,3319921,205239
+Wetlands,40676,13645,4081,66633,30865
+
+Area unit: hectares
+From \ To,Built-up,Vegetation,Water bodies,Bare land,Wetlands
+Built-up,90161.1,137.61,7.92,17415.99,1482.57
+Vegetation,9658.62,70934.67,406.26,49446.18,18964.89
+Water bodies,885.42,342.81,1201.14,66.42,1152.81
+Bare land,147981.87,15494.94,6.21,298792.89,18471.51
+Wetlands,3660.84,1228.05,367.29,5996.97,2777.85

@@ -1,0 +1,2 @@
+Year,Overall_Accuracy,Kappa,Balanced_Accuracy,Training_Observations,Validation_Observations
+2020,0.8715953307392996,0.8205459162082098,0.735587736399293,591,257

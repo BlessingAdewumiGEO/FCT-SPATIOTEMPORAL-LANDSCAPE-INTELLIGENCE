@@ -1,0 +1,258 @@
+﻿Year,Polygon_ID,Reference_Class_ID,Reference_Class,Predicted_Class_ID,Predicted_Class,Valid_Classified_Pixels,Correct
+2020,b54b8c6e-a687-4ef9-868d-5431b70fb6dc,0,Built-up,0,Built-up,188,True
+2020,aba7d2b4-5c92-475b-bdb4-35a2c5daabf5,0,Built-up,0,Built-up,388,True
+2020,72a32a8c-06ec-4749-b2a2-ae99273b3d61,0,Built-up,0,Built-up,94,True
+2020,cda77f7d-d9f1-4f8b-94b7-f8011d52680b,0,Built-up,0,Built-up,404,True
+2020,2a200495-437c-4b95-aa97-0db87e73329b,0,Built-up,0,Built-up,1200,True
+2020,64f5eccd-045e-48ed-92e9-0893c653ee59,0,Built-up,0,Built-up,313,True
+2020,20a81944-0d7e-4ea2-bc9d-b6894fca44ca,0,Built-up,3,Bare land,892,False
+2020,92bb58f9-9e11-45c7-8921-5280ecbc9097,0,Built-up,0,Built-up,127,True
+2020,6eccc60c-39f2-40a6-be8d-8c28c39bcd28,0,Built-up,0,Built-up,697,True
+2020,421ac27a-44e9-4ff2-b4fd-cf3cfd96dd92,0,Built-up,0,Built-up,471,True
+2020,cc3f4b68-43b9-4279-8613-8544d7206eef,0,Built-up,3,Bare land,53,False
+2020,faa95bcd-79ca-43e1-82a6-e25cd4a094a6,0,Built-up,0,Built-up,368,True
+2020,b184c94c-7547-4083-b64b-2017ba2b9fcd,0,Built-up,3,Bare land,758,False
+2020,3a08f6a6-a951-4aa3-9ee7-cd2056be1440,0,Built-up,0,Built-up,328,True
+2020,b59b2899-d875-4f8c-8bb3-b8b644dbeb01,0,Built-up,0,Built-up,553,True
+2020,7947fbe0-ada5-4e92-8dd8-f783720970ce,0,Built-up,0,Built-up,351,True
+2020,d62df534-2dc0-4d87-8c43-45c72cf472cf,0,Built-up,3,Bare land,91,False
+2020,95443837-f974-45a9-9f2e-acba0261cb6e,0,Built-up,0,Built-up,390,True
+2020,e2d31559-3ffe-4cce-b134-2426d5036dc5,0,Built-up,0,Built-up,326,True
+2020,864cf53d-4586-4423-8d1a-adcf7b1f34e3,0,Built-up,0,Built-up,106,True
+2020,7f9b9671-2e77-4311-9abb-5f1c45030e5c,0,Built-up,3,Bare land,531,False
+2020,9d71f33d-7b00-4d7d-9dce-76fa66a95e10,0,Built-up,3,Bare land,191,False
+2020,b59a3847-91eb-4a18-a2df-9b6ec6cd614f,0,Built-up,3,Bare land,454,False
+2020,53711186-e55e-473a-a41a-e82f7d8a06cd,0,Built-up,0,Built-up,954,True
+2020,3b689aea-fcbe-44ff-b04c-ede74e1485e3,0,Built-up,0,Built-up,958,True
+2020,5df295ea-acf3-4915-883a-4f4f93e67162,0,Built-up,0,Built-up,1214,True
+2020,2b87a12d-dd02-466d-bb2e-09bf309464c7,0,Built-up,0,Built-up,160,True
+2020,8347dd85-045c-40a0-9672-c9ccc417c1f2,0,Built-up,0,Built-up,124,True
+2020,923f4b72-c46e-490f-b5e3-a6b17401ae00,0,Built-up,0,Built-up,502,True
+2020,2a045502-e11f-4f6c-9651-6d4223ded759,0,Built-up,0,Built-up,282,True
+2020,c7fb5aef-165f-4719-925f-97ab5e8912db,0,Built-up,0,Built-up,239,True
+2020,d299b72d-f069-401b-b71b-297218289b6e,0,Built-up,0,Built-up,353,True
+2020,c8afb4f3-8fab-4e59-a941-9671a04f0d0c,0,Built-up,0,Built-up,833,True
+2020,ab9715b7-f746-46eb-914d-ceefdf0529b6,0,Built-up,0,Built-up,820,True
+2020,a98bfd59-de08-4990-a03b-bd15aee0cd81,0,Built-up,0,Built-up,47,True
+2020,1cee52c3-b4b1-4b34-9483-eb940985641e,0,Built-up,0,Built-up,71,True
+2020,dfa6744e-281d-4e3a-a26c-742ec4cec43b,0,Built-up,0,Built-up,460,True
+2020,c6363b0e-9113-493b-9852-14aad2f88f72,0,Built-up,0,Built-up,810,True
+2020,2260343a-d0ed-43c2-b2c8-7fcdeab2cd98,0,Built-up,0,Built-up,557,True
+2020,f19c9f83-808b-40a4-a26b-96599c1fc118,0,Built-up,0,Built-up,919,True
+2020,30e44f0a-517f-4942-8345-7a8a94d67776,0,Built-up,0,Built-up,194,True
+2020,c72641d5-f10a-4cbd-89e8-f00dfe22e2a5,0,Built-up,0,Built-up,1016,True
+2020,c9a91bb0-78bc-45f6-91b0-00f085b30220,0,Built-up,0,Built-up,447,True
+2020,01ad849d-53d3-47ba-be8a-32442273b3dd,0,Built-up,0,Built-up,190,True
+2020,2798a2a2-790f-427b-9240-79cdf57c4251,0,Built-up,0,Built-up,113,True
+2020,7dbf7c31-82f2-418b-bc42-316ea089a15d,0,Built-up,0,Built-up,25,True
+2020,2d5ae9fe-1a58-4b3a-abb7-6b058acabeee,0,Built-up,0,Built-up,158,True
+2020,ffeabbb5-cdcf-470b-8e13-65f8f7fb00e6,0,Built-up,0,Built-up,392,True
+2020,8e8c47fd-b493-4371-a87a-def1421d920b,0,Built-up,0,Built-up,109,True
+2020,91280415-43ec-423f-b2e7-ccff275b0213,0,Built-up,0,Built-up,242,True
+2020,126ab30e-56a5-48d2-92f6-a08d19a641ef,0,Built-up,0,Built-up,293,True
+2020,bbb2e7ac-bc61-49cc-9e88-0e75ea5dd78e,0,Built-up,0,Built-up,82,True
+2020,7ad3d0c6-6fe0-4ddd-bde1-c896ebe08238,0,Built-up,0,Built-up,519,True
+2020,70cc2b61-6476-4076-8988-c6f0e1fd8063,0,Built-up,0,Built-up,362,True
+2020,d5682249-3ac2-4ad7-96bb-6a9923293755,0,Built-up,0,Built-up,100,True
+2020,688f0730-994c-43a7-96ba-daa08b4593f5,0,Built-up,0,Built-up,746,True
+2020,bde039ec-93c1-47c2-9f0e-8af8d17a1f52,0,Built-up,0,Built-up,502,True
+2020,22628317-b453-428e-8b7c-415601f5c345,0,Built-up,0,Built-up,248,True
+2020,6c471857-de5d-4d3c-8a50-cca47489f5dc,0,Built-up,0,Built-up,208,True
+2020,623dd013-5c89-431d-b75a-a5a53fd72999,0,Built-up,0,Built-up,255,True
+2020,06da2d81-e290-4396-9454-01d05dea348f,0,Built-up,0,Built-up,122,True
+2020,c7c528fc-690b-4cac-a609-3389fd9789d1,1,Vegetation,1,Vegetation,650,True
+2020,24851cd8-eda1-4d67-9858-85707162e858,1,Vegetation,1,Vegetation,221,True
+2020,524ca9fb-d7d6-4fd6-aad3-02cb132e63b9,1,Vegetation,1,Vegetation,23,True
+2020,eb2284c7-350f-4915-860b-accfc649b8ea,1,Vegetation,1,Vegetation,147,True
+2020,f6b5ed14-d4de-4e24-807e-f08008ecb019,1,Vegetation,1,Vegetation,54,True
+2020,d4315d13-0b27-4d63-bcc3-5601b0fa2077,1,Vegetation,1,Vegetation,111,True
+2020,a677167f-6a8d-49d0-847e-61ccc7bc5cd3,1,Vegetation,1,Vegetation,1492,True
+2020,05883bf7-f215-4d8b-8c11-6266fda0c8c7,1,Vegetation,1,Vegetation,669,True
+2020,deabd9bb-f32a-4f44-9243-293063fa628a,1,Vegetation,1,Vegetation,29,True
+2020,5e020239-bb12-47ae-bf37-66b26b023468,1,Vegetation,1,Vegetation,38,True
+2020,88ca7958-940f-450f-959d-6c8e64d1a4c6,1,Vegetation,1,Vegetation,45,True
+2020,64d4e6fe-450f-41e9-a7ca-8fa1886326ed,1,Vegetation,1,Vegetation,66,True
+2020,88ac7b51-300c-4ab4-ae3e-add5d9d59862,1,Vegetation,1,Vegetation,179,True
+2020,e93612ae-997d-4a3c-9844-735e96ac85bd,1,Vegetation,2,Water bodies,102,False
+2020,90114d4e-1d7d-4289-b67f-f6760115d93e,1,Vegetation,1,Vegetation,123,True
+2020,c34b9c94-539f-4eba-926b-387a527dffb2,1,Vegetation,1,Vegetation,2073,True
+2020,5e31e448-9b43-4d8a-9183-42b713049cfb,1,Vegetation,1,Vegetation,792,True
+2020,1c70ea15-c4a6-41b1-8faf-7987e8d11283,1,Vegetation,1,Vegetation,53,True
+2020,4f493c18-cd70-46f4-bf7f-0348108f78fe,1,Vegetation,1,Vegetation,22,True
+2020,df2d8105-87e3-4ef7-9eb5-fe0c66d51ad0,1,Vegetation,1,Vegetation,13,True
+2020,b69fd99b-02bf-43bd-8863-9cb2d2cf2df8,1,Vegetation,1,Vegetation,201,True
+2020,77cba37a-003a-4ab8-9c92-d933b9895647,1,Vegetation,1,Vegetation,4041,True
+2020,bddfced7-77bf-4c5b-b9d7-bea141cbbe23,1,Vegetation,1,Vegetation,2555,True
+2020,0c9f6f0d-92ee-4682-9ecf-c10f7c6f819d,1,Vegetation,1,Vegetation,2048,True
+2020,82a570e5-9023-4b68-b1dd-7f0b0096856f,1,Vegetation,1,Vegetation,2154,True
+2020,79a0ea74-b5c1-4df8-a491-05bace0bfabc,1,Vegetation,3,Bare land,42,False
+2020,65588244-33fd-4542-8efc-8781239c1b9c,1,Vegetation,1,Vegetation,21,True
+2020,e40cc928-dc7b-4adc-bf63-09b0fad259c0,1,Vegetation,1,Vegetation,59,True
+2020,f3ddd8dd-9543-4df3-b914-360722ee217d,1,Vegetation,1,Vegetation,27,True
+2020,fb9df8bf-cf7a-43df-b936-524a878a82b4,1,Vegetation,1,Vegetation,87,True
+2020,cf08f0ca-b0cf-46a2-9196-4a09c9f329cd,1,Vegetation,1,Vegetation,657,True
+2020,6f62636e-75e9-484c-b1e1-72c2caad6092,1,Vegetation,1,Vegetation,22,True
+2020,dcbe0946-2ba9-4009-aed8-7509e9cc10a6,1,Vegetation,1,Vegetation,381,True
+2020,24e6f48e-e353-4a92-b30e-193a8b02c588,1,Vegetation,1,Vegetation,49,True
+2020,204b1448-6a94-48d3-9200-98cedd84e60d,1,Vegetation,1,Vegetation,122,True
+2020,60a908a8-e6a7-4851-985d-5f267bc62eac,1,Vegetation,1,Vegetation,46,True
+2020,9343f3b0-a851-4403-a419-501e6920992e,1,Vegetation,1,Vegetation,178,True
+2020,d724c518-85e6-433a-b3ba-6789cfd45383,1,Vegetation,1,Vegetation,160,True
+2020,a7ac2af9-e062-46ef-9f89-a7d4d3cead27,1,Vegetation,1,Vegetation,194,True
+2020,1d150171-8107-48e3-97dd-e159f8e04fb8,1,Vegetation,1,Vegetation,49,True
+2020,07e98444-3446-4906-8e91-771a7167c83d,1,Vegetation,1,Vegetation,281,True
+2020,b5aebb2b-39eb-42ca-b5cf-d41c8c5c5449,1,Vegetation,1,Vegetation,983,True
+2020,5432d3a3-2db0-4145-a51a-4710b4731738,1,Vegetation,0,Built-up,26,False
+2020,08fdd23a-d985-4010-92e3-358b1e6a5e1a,1,Vegetation,1,Vegetation,1010,True
+2020,ae7bc8d8-f818-4ee5-9605-77394b8c1cc7,1,Vegetation,1,Vegetation,1028,True
+2020,49a803e3-40aa-4aae-b98f-0844ae7f075e,1,Vegetation,1,Vegetation,8,True
+2020,0e479016-505e-4bad-9b8d-1b09df64a147,1,Vegetation,1,Vegetation,36,True
+2020,99c7d731-a35c-4508-bab7-a4caadd8a4d8,1,Vegetation,1,Vegetation,124,True
+2020,09156756-82c1-4f43-95a5-e9f7d9a9a467,1,Vegetation,1,Vegetation,48,True
+2020,1971a792-074c-4e88-9f8a-98343e68507d,1,Vegetation,1,Vegetation,66,True
+2020,0053387a-f6c1-429f-ae5e-7ba9ce4edc10,1,Vegetation,1,Vegetation,100,True
+2020,173e85f9-9680-475c-abe9-5b3d725c3389,1,Vegetation,1,Vegetation,69,True
+2020,88f9a421-a521-4f26-8791-fcf5f4d35c73,1,Vegetation,1,Vegetation,336,True
+2020,42fdab6f-2332-4218-9a1c-6c9c3b7bcc20,1,Vegetation,1,Vegetation,103,True
+2020,00e0a4eb-518a-48b8-aca2-52f79c0a5762,1,Vegetation,2,Water bodies,9,False
+2020,d19bd62a-935b-4f38-aad1-a97a67555414,1,Vegetation,1,Vegetation,743,True
+2020,bb9ea312-5e8e-4891-863c-e15c8483bd8a,1,Vegetation,1,Vegetation,14,True
+2020,d1d78247-a34f-4475-bf1b-5594bfafaa5c,1,Vegetation,1,Vegetation,206,True
+2020,69886ede-f3dd-4b94-a1a0-69d65705468d,1,Vegetation,1,Vegetation,187,True
+2020,83875000-fbca-4a71-88b7-5f2b8520d897,1,Vegetation,1,Vegetation,117,True
+2020,0216c8a3-7dca-444c-a477-58de0f989d87,1,Vegetation,1,Vegetation,36,True
+2020,e980479e-61d7-4dd4-9398-b734a7414542,2,Water bodies,2,Water bodies,26,True
+2020,a722ec10-a8f2-4651-b33c-98d9b3041820,2,Water bodies,2,Water bodies,33,True
+2020,a39fa97a-e5ec-45ce-ad42-368367d88446,2,Water bodies,2,Water bodies,152,True
+2020,14be5e15-f3f4-4770-a0e4-c4f792b3ef75,2,Water bodies,2,Water bodies,50,True
+2020,2acde3bd-a382-4ddb-b1b0-439daaaa2a33,2,Water bodies,2,Water bodies,13,True
+2020,1af89456-922e-4229-8cb2-a9dfe1848e87,2,Water bodies,2,Water bodies,26,True
+2020,2557975d-807c-4295-bb9e-964ef48f75d2,2,Water bodies,2,Water bodies,79,True
+2020,262c6f60-4ce7-4bf5-8361-9af1293d85fc,2,Water bodies,2,Water bodies,485,True
+2020,eba3abbe-db11-498f-9e36-8282daf01e20,2,Water bodies,2,Water bodies,25,True
+2020,fd0f04b3-2708-41f6-ae1b-b81e94c92ce5,2,Water bodies,2,Water bodies,34,True
+2020,1bcb8642-422a-4335-9bab-c57da810bf3b,2,Water bodies,2,Water bodies,21,True
+2020,29b9b6c9-173e-4dd7-9fae-57998751e46d,2,Water bodies,2,Water bodies,21,True
+2020,a81ff54a-7749-4fb3-bb71-710753c06083,2,Water bodies,2,Water bodies,36,True
+2020,293fba78-e2ce-42bb-b859-7b9ccbdc60ce,2,Water bodies,2,Water bodies,31,True
+2020,abbaf1d0-909a-420c-812e-f130029502db,2,Water bodies,1,Vegetation,26,False
+2020,16883997-1a7d-427b-8ebd-fad216f8b675,2,Water bodies,2,Water bodies,16,True
+2020,cb6ce8e4-be5f-4633-9a17-71c3670e7e23,2,Water bodies,1,Vegetation,32,False
+2020,23bd7e92-a455-4ef3-b298-714edafaf4af,2,Water bodies,2,Water bodies,49,True
+2020,1359e3cf-98dc-4405-920d-cbb40115eef8,2,Water bodies,2,Water bodies,12,True
+2020,0121e3c6-6d33-4baa-853c-21558c0f3ed6,2,Water bodies,2,Water bodies,9,True
+2020,6b179442-6b85-4706-8d6e-68df33999682,2,Water bodies,2,Water bodies,80,True
+2020,7a3be3ad-8743-4989-a4b8-ab9533f236a0,3,Bare land,3,Bare land,5305,True
+2020,8e48d82e-69c1-4039-bd5a-93cf9dbb6b10,3,Bare land,3,Bare land,170,True
+2020,9f065a84-7183-4ce1-821b-d7d37ac2ecc0,3,Bare land,3,Bare land,325,True
+2020,08a1dfdc-6580-417c-90d0-a7d259af7c9e,3,Bare land,0,Built-up,2568,False
+2020,296e4481-2c9a-432f-bd54-5b11886c8b61,3,Bare land,3,Bare land,9174,True
+2020,08376d31-b3ba-42f0-ac47-89cb3060d167,3,Bare land,3,Bare land,172,True
+2020,6a099c2f-4fe1-46d5-920d-b33f5bc3b66f,3,Bare land,3,Bare land,38,True
+2020,a51718ee-0de7-4a77-befc-deae463bc696,3,Bare land,3,Bare land,287,True
+2020,daa45fd4-c10b-4599-9dc9-e034f0c868b9,3,Bare land,3,Bare land,132,True
+2020,2a18b671-3a2b-4976-8c76-432987524839,3,Bare land,3,Bare land,1249,True
+2020,52650c56-b1d0-4b4c-8af7-1522f52801a5,3,Bare land,3,Bare land,428,True
+2020,bcdbca66-ce32-4103-81c6-d0b92afcfddc,3,Bare land,3,Bare land,102,True
+2020,77018afc-9bd4-4d72-8f19-6e6b1e1fb466,3,Bare land,3,Bare land,418,True
+2020,343ef43d-c7be-4f23-a555-95ee31ec7ce4,3,Bare land,3,Bare land,226,True
+2020,2cd4a9de-9165-4c08-9f86-759217606fc9,3,Bare land,3,Bare land,310,True
+2020,3d05dc0b-c5fd-4274-9344-80c76e0732f0,3,Bare land,1,Vegetation,179,False
+2020,499a8cf1-d23c-4114-93c9-abea923279c7,3,Bare land,3,Bare land,330,True
+2020,730c3b3d-9906-41a5-81a4-9eae3ef3f9d8,3,Bare land,3,Bare land,550,True
+2020,86171783-c759-4e80-be91-bc39a9e901fb,3,Bare land,3,Bare land,353,True
+2020,07854ef0-7673-4b34-b5e9-f06469bf42ba,3,Bare land,3,Bare land,5670,True
+2020,cc860af7-31d0-4fcf-be68-2a4d721bb086,3,Bare land,3,Bare land,119,True
+2020,300f0859-ece5-46cc-9d25-ee19c6e160e5,3,Bare land,3,Bare land,292,True
+2020,c65bb7d1-880a-4d41-a95a-fe37a406242a,3,Bare land,3,Bare land,99,True
+2020,8c6eb813-f1d8-4cce-9f74-56fed270d282,3,Bare land,3,Bare land,412,True
+2020,68ab2ac2-b555-4166-875e-7cc80126d252,3,Bare land,3,Bare land,85,True
+2020,5b26540d-b1a0-44b6-8203-66c84e1a94d2,3,Bare land,3,Bare land,109,True
+2020,965dbe57-a6d8-427c-92b1-dab4d0050f90,3,Bare land,3,Bare land,614,True
+2020,0241c866-0964-4adb-9638-d2042ebb8dd0,3,Bare land,3,Bare land,5886,True
+2020,14b50b6d-4481-4e32-9df5-f0274facec60,3,Bare land,3,Bare land,50,True
+2020,882a9258-3d18-4fb0-9dce-05d524dde8b1,3,Bare land,3,Bare land,424,True
+2020,35bc5f59-6892-4750-bfb6-7e9364bea8ee,3,Bare land,3,Bare land,1137,True
+2020,a03eafe3-976b-4957-8f65-2680b1b3eddd,3,Bare land,3,Bare land,941,True
+2020,77e90586-5277-469b-93c1-5e6f7b5cea34,3,Bare land,3,Bare land,26,True
+2020,5d95aff4-2608-459f-b20b-62a29d1e753f,3,Bare land,3,Bare land,208,True
+2020,cd2b5787-ac1c-4996-a584-b17b4c2bc6cb,3,Bare land,3,Bare land,1195,True
+2020,8ea34eb2-d910-4ca2-837d-ec44f82a1d45,3,Bare land,3,Bare land,162,True
+2020,c2fba48a-95b1-41ea-b8bc-2a9983a193f1,3,Bare land,3,Bare land,22,True
+2020,242e710d-8900-40c1-92ed-b9bb356f444a,3,Bare land,3,Bare land,84,True
+2020,9a205cac-88b0-47e8-8aae-81642a26442d,3,Bare land,3,Bare land,416,True
+2020,0f8e6544-c93d-4ea0-a78f-03b64f85653d,3,Bare land,3,Bare land,1939,True
+2020,f1bd2900-e4d9-41ca-954f-f2e3584d5d14,3,Bare land,3,Bare land,320,True
+2020,40fe7f55-8536-4c1c-90f3-12c9e7c7d2b1,3,Bare land,3,Bare land,35,True
+2020,06e1f5ce-ecb2-4fd4-bd17-c935cbfbbcd0,3,Bare land,3,Bare land,102,True
+2020,b55bb9e1-e5f6-485a-8f51-b1a620008b3c,3,Bare land,3,Bare land,655,True
+2020,47c3bd76-5e1f-4882-af5c-f1d2c05e3667,3,Bare land,3,Bare land,716,True
+2020,4c987bbe-6252-4370-8974-3cad529112bb,3,Bare land,3,Bare land,1074,True
+2020,6a7a6743-dc4f-4093-9367-55d58dd51e41,3,Bare land,3,Bare land,306,True
+2020,51bb1601-f77d-46ab-bf24-1c4be3fcf618,3,Bare land,3,Bare land,375,True
+2020,19b96511-093f-40e4-a94c-d1ac05dfc8a2,3,Bare land,3,Bare land,184,True
+2020,816ba543-b258-410d-a9c1-fdfe9f39a184,3,Bare land,3,Bare land,149,True
+2020,15b610d5-d409-413a-b7ad-561aa8d8335e,3,Bare land,3,Bare land,19,True
+2020,4ddb34b9-67ec-4e88-b7a8-5d21f64fb900,3,Bare land,3,Bare land,18,True
+2020,b1dd6e7f-0658-4414-8759-9471c9c665a4,3,Bare land,3,Bare land,108,True
+2020,2459fb35-aaf6-4c9c-9499-e6527323f3d3,3,Bare land,1,Vegetation,126,False
+2020,b6d765a0-c94b-4bb3-a88c-f68ebba61b62,3,Bare land,3,Bare land,283,True
+2020,320291f4-c43c-4cd0-9132-88902149bde1,3,Bare land,3,Bare land,705,True
+2020,f1c21a5f-851c-4725-93cf-0af8c0f9b991,3,Bare land,3,Bare land,260,True
+2020,3f1569ec-63ce-44ab-825c-b5fde3352b49,3,Bare land,3,Bare land,215,True
+2020,44d43518-4fe3-4806-ab0b-6913928dbe59,3,Bare land,3,Bare land,714,True
+2020,157f1ab4-56f8-4ceb-9223-cdfe32dd2abb,3,Bare land,3,Bare land,33,True
+2020,35666c58-b769-4d1c-b18e-02c1f0704509,3,Bare land,3,Bare land,168,True
+2020,eac9a453-6350-4078-acff-992564ce7f9d,3,Bare land,3,Bare land,4030,True
+2020,fd2f7f19-b58b-4e6b-ac08-e7c687f6da7d,3,Bare land,3,Bare land,463,True
+2020,fb542459-44cb-4d3a-97e1-87236f610f52,3,Bare land,3,Bare land,145,True
+2020,9803f56e-9a98-45d1-a1ad-4df59916ffa7,3,Bare land,3,Bare land,490,True
+2020,658716a6-9f9a-4a73-bbec-7c6c09f63f9b,3,Bare land,3,Bare land,175,True
+2020,cdefba4f-1b77-4853-9895-3e2f9da8367c,3,Bare land,3,Bare land,196,True
+2020,a0c5afa9-098d-47af-97ef-4e73981ab172,3,Bare land,0,Built-up,437,False
+2020,7538d780-a24c-43cf-96dc-76a3693930cf,3,Bare land,3,Bare land,88,True
+2020,d8a15fb9-b764-4dd9-b703-b6969055d74a,3,Bare land,3,Bare land,151,True
+2020,08b3b540-7e0b-4b01-a3f4-d9ec33fb3ef5,3,Bare land,3,Bare land,266,True
+2020,ed1a1667-730c-44ff-aebf-4de94327fb12,3,Bare land,3,Bare land,76,True
+2020,2fd08dab-9a4e-47c4-bbc1-7e9110ec3ead,3,Bare land,3,Bare land,1275,True
+2020,b8127d8c-6553-44f3-8b78-98adbb8324d6,3,Bare land,3,Bare land,3185,True
+2020,757e2923-66bb-42a5-88be-845d5ab50b05,3,Bare land,3,Bare land,83,True
+2020,7e364a46-ab64-4ca8-ba31-2620b1bb73fb,3,Bare land,3,Bare land,354,True
+2020,2d60e010-b7db-4ee4-8041-ced140d5b1ed,3,Bare land,3,Bare land,220,True
+2020,3c45c405-ced8-4e98-abd3-e6f1e6a3cd6a,3,Bare land,3,Bare land,1830,True
+2020,e421070b-a3de-4ad1-8c6c-1e4203441c73,3,Bare land,3,Bare land,25,True
+2020,59b6e575-8511-4c3f-8a1a-a1969be6707a,3,Bare land,3,Bare land,326,True
+2020,80423943-e252-46a6-996f-056e087748bc,3,Bare land,3,Bare land,2285,True
+2020,42e80c27-e505-4210-8b97-addc10865fd8,3,Bare land,3,Bare land,150,True
+2020,2504c873-7c96-4cd2-b377-94d712cb78ed,3,Bare land,3,Bare land,982,True
+2020,28b77834-4093-43e1-badd-98ff9fec684a,3,Bare land,3,Bare land,216,True
+2020,c4179ccd-b2dc-4c55-bcfe-0292965a6238,3,Bare land,3,Bare land,231,True
+2020,70f6ad08-aa77-45dd-b942-3a3e72de4df9,3,Bare land,3,Bare land,269,True
+2020,54b3f751-03f8-4cd4-a4e3-764cfb4a5ac6,3,Bare land,3,Bare land,380,True
+2020,e9647d9a-cacd-4cab-b2a6-7347909f64dd,3,Bare land,3,Bare land,141,True
+2020,a5e8d1b8-e9a0-4d1d-883d-ef4fbef6ce6e,3,Bare land,3,Bare land,345,True
+2020,d4003bf5-a9be-48c0-9d26-386d7810937c,3,Bare land,3,Bare land,378,True
+2020,10946a77-241f-4942-864f-6259b2e89b03,3,Bare land,3,Bare land,161,True
+2020,0225e94e-9ad6-4599-b146-1f2f066d3bd7,3,Bare land,3,Bare land,451,True
+2020,6cc7ce22-816f-4f7e-ab1c-ba189feb4339,3,Bare land,3,Bare land,1438,True
+2020,87fa19cc-535c-456d-bbb9-b77c161cda27,3,Bare land,3,Bare land,1351,True
+2020,7ac8de17-ede5-41f6-a2b2-2b9feac8718b,3,Bare land,3,Bare land,1100,True
+2020,0d2cc463-8b86-459d-af9c-4cb2b30fac1f,3,Bare land,3,Bare land,616,True
+2020,f27735f2-7194-4a32-9595-217267b9e54d,3,Bare land,3,Bare land,584,True
+2020,64fc3c9d-71f3-484a-8750-8e65dd55e50c,3,Bare land,3,Bare land,545,True
+2020,613a852f-7410-48d4-87cc-dac32c5def0a,3,Bare land,3,Bare land,66,True
+2020,5d92200e-d9ba-4b23-a94e-befe214afbad,3,Bare land,3,Bare land,148,True
+2020,9ab4d389-dbfb-47a0-bec0-167ac889874e,3,Bare land,1,Vegetation,128,False
+2020,7020ef34-0d41-487f-9458-176870b35bb2,4,Wetlands,1,Vegetation,287,False
+2020,5073357c-33ea-4e88-bf32-19ede73e8533,4,Wetlands,1,Vegetation,112,False
+2020,9f5d4593-5d57-4688-9f5c-39e039027fc9,4,Wetlands,3,Bare land,681,False
+2020,74c98a01-10c9-4cc1-928a-7684577d8db8,4,Wetlands,3,Bare land,517,False
+2020,5182b676-b1da-4038-a469-4c464001ebf9,4,Wetlands,3,Bare land,422,False
+2020,f0ec5d3b-3cbe-470d-911d-21a4fae82eb3,4,Wetlands,1,Vegetation,420,False
+2020,49672939-2153-429a-af70-bc9bb5066324,4,Wetlands,1,Vegetation,1051,False
+2020,c124d6d2-a193-4ce0-9842-77b663861d8f,4,Wetlands,1,Vegetation,978,False
+2020,cb49c8de-031b-4d43-818f-2ab7bdb4fa7c,4,Wetlands,3,Bare land,376,False
+2020,7c45d76c-01fc-4ba6-ab9d-d1c9766cbcee,4,Wetlands,3,Bare land,1448,False
+2020,587329f6-4a41-46a5-bf77-345b3972d086,4,Wetlands,3,Bare land,323,False
+2020,95c782d6-58ff-4526-9ed5-f8cfb86dcfbe,4,Wetlands,1,Vegetation,197,False
+2020,9b89551d-d453-428d-9048-171a2e960a0d,4,Wetlands,3,Bare land,836,False

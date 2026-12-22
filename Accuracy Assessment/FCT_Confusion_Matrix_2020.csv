@@ -1,0 +1,6 @@
+﻿Reference / Predicted,Predicted_Built-up,Predicted_Vegetation,Predicted_Water bodies,Predicted_Bare land,Predicted_Wetlands
+Reference_Built-up,54,0,0,7,0
+Reference_Vegetation,1,57,2,1,0
+Reference_Water bodies,0,2,19,0,0
+Reference_Bare land,2,3,0,96,0
+Reference_Wetlands,0,6,0,7,0

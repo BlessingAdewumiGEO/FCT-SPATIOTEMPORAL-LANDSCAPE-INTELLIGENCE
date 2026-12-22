@@ -1,0 +1,8 @@
+﻿Data/composites/FCT_Landsat_Composite_2015.tif
+Data/composites/FCT_Landsat_Composite_2020.tif
+Data/composites/FCT_Landsat_Composite_2025.tif
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/

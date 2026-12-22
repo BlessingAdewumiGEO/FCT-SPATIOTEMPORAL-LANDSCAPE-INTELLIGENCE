@@ -1,0 +1,15 @@
+﻿Transition matrix: 2015 to 2025
+From \ To,Built-up,Vegetation,Water bodies,Bare land,Wetlands
+Built-up,657051,1536,239,134451,11185
+Vegetation,254861,706338,10147,852177,216010
+Water bodies,6187,259,11128,260,7065
+Bare land,1869397,250465,519,3118318,216217
+Wetlands,16369,20714,65,24999,25630
+
+Area unit: hectares
+From \ To,Built-up,Vegetation,Water bodies,Bare land,Wetlands
+Built-up,59134.59,138.24,21.51,12100.59,1006.65
+Vegetation,22937.49,63570.42,913.23,76695.93,19440.9
+Water bodies,556.83,23.31,1001.52,23.4,635.85
+Bare land,168245.73,22541.85,46.71,280648.62,19459.53
+Wetlands,1473.21,1864.26,5.85,2249.91,2306.7

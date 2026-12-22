@@ -1,0 +1,27 @@
+﻿FCT LULC DETAILED TRANSITION STATISTICS
+Comparison,2015-2025
+Total valid pixels,8411587
+Changed area (ha),350380.98
+Unchanged area (ha),406661.85
+
+From class,To class,Transition,Pixels,Area (ha),Percentage (%)
+Built-up,Vegetation,Built-up -> Vegetation,1536,138.24,0.0183
+Built-up,Water bodies,Built-up -> Water bodies,239,21.51,0.0028
+Built-up,Bare land,Built-up -> Bare land,134451,12100.59,1.5984
+Built-up,Wetlands,Built-up -> Wetlands,11185,1006.65,0.133
+Vegetation,Built-up,Vegetation -> Built-up,254861,22937.49,3.0299
+Vegetation,Water bodies,Vegetation -> Water bodies,10147,913.23,0.1206
+Vegetation,Bare land,Vegetation -> Bare land,852177,76695.93,10.131
+Vegetation,Wetlands,Vegetation -> Wetlands,216010,19440.9,2.568
+Water bodies,Built-up,Water bodies -> Built-up,6187,556.83,0.0736
+Water bodies,Vegetation,Water bodies -> Vegetation,259,23.31,0.0031
+Water bodies,Bare land,Water bodies -> Bare land,260,23.4,0.0031
+Water bodies,Wetlands,Water bodies -> Wetlands,7065,635.85,0.084
+Bare land,Built-up,Bare land -> Built-up,1869397,168245.73,22.2241
+Bare land,Vegetation,Bare land -> Vegetation,250465,22541.85,2.9776
+Bare land,Water bodies,Bare land -> Water bodies,519,46.71,0.0062
+Bare land,Wetlands,Bare land -> Wetlands,216217,19459.53,2.5705
+Wetlands,Built-up,Wetlands -> Built-up,16369,1473.21,0.1946
+Wetlands,Vegetation,Wetlands -> Vegetation,20714,1864.26,0.2463
+Wetlands,Water bodies,Wetlands -> Water bodies,65,5.85,0.0008
+Wetlands,Bare land,Wetlands -> Bare land,24999,2249.91,0.2972
